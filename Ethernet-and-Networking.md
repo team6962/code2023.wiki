@@ -1,7 +1,7 @@
 # Wiring Diagram
 ![Ethernet Wiring Diagram](https://docs.limelightvision.io/en/latest/_images/wiring.jpg)
 
-# Notes
+# Wiring Notes
 - Always wire all devices to a central hub, rather than directly into the radio (unless it's a test chassis with only a radio and a RoboRIO).
 - Use a non-PoE hub, since the FRC components don't support normal PoE voltages and instead require lower voltage supplied by custom FRC injectors like the [REV PoE Injector Cable](https://www.revrobotics.com/rev-11-1210/) and [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/)
 - Use PoE when possible (Radios, Limelights, etc) instead of electrical wiring to the PDP since Ethernet is more a more stable connection (it "clicks" in place, etc).
