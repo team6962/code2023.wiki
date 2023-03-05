@@ -9,5 +9,5 @@
 - Can be wired to any `PDP` port not in use for something else, and needs appropriate circuit breaker (5A, 10A, 20A, etc)
 
 # RoboRIO
-- Must be wired directly to the `PDP` to the specific port reserved for it (see the game manual).
+- _MUST_ be wired directly to the `PDP` to the specific port reserved for it (see the game manual).
 
