@@ -11,6 +11,10 @@
 - Ensure the rotation is correct (`navX2 mxp` logo in "back left" quadrant relative to robot, little compass symbol with N pointed foward to front of robot)
 - If necessary, can be adjusted via `OmniMount` (see Docs).
 
+# Interface
+- Use the `SPI` interface! It operates at <1ms of latency and supports 2Mbps (megabits per second) data rate (see Docs).
+  - The `I2C` interface, by contrast, is ~10ms and supports 400kbps (kilobits per second). :(
+
 # Calibration
 - Seems to be very important, need to do more research.
 
