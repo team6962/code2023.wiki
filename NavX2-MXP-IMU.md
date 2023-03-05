@@ -14,6 +14,7 @@
 # Interface
 - Use the `SPI` interface! It operates at <1ms of latency and supports 2Mbps (megabits per second) data rate (see Docs).
   - The `I2C` interface, by contrast, is ~10ms and supports 400kbps (kilobits per second). :(
+  - Sample code: `ahrs = new AHRS(SPI.Port.kMXP);`
 
 # Calibration
 - Seems to be very important, need to do more research.
